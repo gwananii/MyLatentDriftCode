@@ -1,0 +1,18 @@
+# Conda environment for "Latent Drift (5).ipynb".
+# Create with:  conda env create -f environment.yml   then:  conda activate latent-drift
+name: latent-drift
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - pandas=2.2.2
+  - scipy=1.13.1
+  - matplotlib=3.9.2
+  - statsmodels=0.14.2
+  - numba
+  - joblib
+  - jupyterlab
+  - pip
+  - pip:
+      - yfinance        # only needed to download fresh data (Part 0B)
