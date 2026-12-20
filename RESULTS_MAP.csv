@@ -1,0 +1,47 @@
+manuscript_object,notebook_part,output_files
+Table 1,Part 7,tables/table1_gamma_grid.csv
+Section 3.3 GJR examples and parameter grid,Part 7,tables/table_gjr_examples.csv; tables/table_phase_grid.csv
+Figure 1,Part 12R,figures_revised/fig1_regimes.png|pdf
+Figure 2,Part 12R,figures_revised/fig2_gamma_vs_persistence.png|pdf
+Table 2,Part 4,tables/table2_full_samples.csv
+Table 3,Part 4,tables/table3_drift95.csv
+Table 4,Part 4,tables/table4_threshold_profile.csv
+Figures 3-7,Part 12R,figures_revised/fig3_exceedance_ratios; fig4_regime_map; fig5_gamma_over_nu; fig6_tail_survival; fig7_hill_plots (.png|pdf)
+Table 5,Part 8,tables/table5_hill_sim.csv
+Figures 8-9,Part 12P,figures/fig8_violations_by_quintile.png; figures/fig9_sp500_var_paths.png; tables/p12_Q_violations_by_quintile.csv
+Tables 6-7,Part 4 (rolling backtests of Part 5),tables/table6_7_var_backtests.csv; forecasts/forecasts_<ASSET>.csv
+Table 8,Part 4 (rolling backtests of Part 5),tables/table8_es_backtests.csv; forecasts/forecasts_<ASSET>.csv
+Table 9,Part 4,tables/table9_single_split.csv
+Table 10 Panel A and Section 5.7 (full-sample asymmetric fits),Part 8C,tables/table_asym_fits.csv; tables/table_asym_drift.csv
+Table 10 Panel B (rolling asymmetric backtests),Part 8C,tables/table_asym_backtests.csv; tables/table_asym_refits.csv; tables/table_asym_constraint_check.csv; forecasts/forecasts_<ASSET>_<SPEC>.csv
+Section 5.2 out-of-sample drift tests,Part 4,tables/table_oos_drift.csv
+Section 5.6 data robustness,Part 6,tables/table_robust_*.csv
+Appendix B (Table B1),Part 4,tables/tableB1_regimes.csv; tables/table_hill_all.csv; tables/table_drift_all.csv
+Appendix C (Table C1),Part 8,tables/tableC1_profiles.csv; tables/tableC1_notes.csv
+Appendix D (Table D1),Part 8,tables/tableD1.csv; tables/tableD1_raw.csv
+Appendix E (Tables E1-E2),Part 8,tables/tableE1_egarch_ratios.csv; tables/tableE2_egarch_tail_index.csv
+Appendix F (Figure F1),Part 9,tables/tableF_threshold_diagnostics.csv; figures/figF1_threshold_diagnostics.png
+Appendix G (Table G1),Part 8B,tables/table_sensitivity_backtests.csv; tables/table_sensitivity_summary.csv
+Appendix H (Table H1 and Figure H1),Part 8B,tables/table_prop3_illustration.csv; tables/table_prop3_rates.csv; tables/table_prop3_montecarlo.csv; figures/fig_prop3_illustration.png
+Table I1,Part 12A,tables/p12_A_drift_boot.csv; tables/p12_A_auto_block.csv; tables/p12_A_oos_boot.csv
+Section 4.4 circular-shift minimum lag,Part 12B,tables/p12_B_shift_lags.csv
+Table I2,Part 12C,tables/p12_C_multiple_testing.csv
+Table I3,Parts 12D and 12E,tables/p12_D_nu_minus_gamma.csv; tables/p12_E_pboot.csv; tables/p12_E_pboot_raw.csv
+Table I4,Part 12F,tables/p12_F_residual_diagnostics.csv
+Table I5 and Section 5.8 (EGARCH),Part 12G,tables/p12_G_egarch_fits.csv; tables/p12_G_egarch_drift.csv; tables/p12_G_egarch_backtests.csv
+Table I6,Parts 12H 12I 12J 12K,tables/p12_H_var_estimation_risk.csv; tables/p12_I_dq_realtime.csv; tables/p12_J_fz0_means.csv; tables/p12_J_fz0_dm.csv; tables/p12_K_duration_mc.csv
+Table I7,Parts 12L and 12O,tables/p12_L_artefact_days.csv; tables/p12_L_drift_without_artefacts.csv; tables/p12_O_wti20apr_*.csv
+Section 5.3 Hill ordering simulation,Part 12M,tables/p12_M_hill_regimes.csv; tables/p12_M_hill_regimes_raw.csv
+Section 5.2 short-sample and nonstationary size,Part 12N,tables/p12_N_size.csv; tables/p12_N_size_raw.csv
+Size of drift tests (Section 4.4),Part 8,tables/table_size_sim.csv; tables/table_size_sim_raw.csv
+Table I8 and Section 5.8 (order identification),Part 12P,tables/p12_P_pre_estimation_arch.csv; tables/p12_P_order_diag.csv; tables/p12_P_order_drift.csv; tables/p12_P_order_backtests.csv
+Table I9 (historical simulation),Part 12T,tables/p12_T_hs_var.csv; tables/p12_T_hs_es.csv; tables/p12_T_hs_fz0_dm.csv; tables/p12_T_hs_window_sensitivity.csv; forecasts/forecasts_<ASSET>_hs.csv
+Table I10 (Fisher and DQ nulls),Part 12U,tables/p12_U_dq_decomposition.csv
+Table I11 (ES Monte Carlo precision),Part 12U,tables/p12_U_es_mc_precision.csv
+Table I12 (size under near-integration),Part 12U,tables/p12_U_size_near_integrated.csv; tables/p12_U_size_near_integrated_raw.csv
+Table I13 (dependence-robust ES tests),Part 12V,tables/p12_V_es_dependence_robust.csv
+Table I14 (size and power of the ES tests),Part 12V,tables/p12_V_es_size.csv; tables/p12_V_es_size_raw.csv
+Table I15 (filter estimation risk in rolling VaR),Part 12V,tables/p12_V_var_filter_estimation_risk.csv; forecasts/forecasts_<ASSET>_filter_risk.csv
+Appendix J (Table J1),Part 12S; Part 12U; Part 12V,tables/p12_S_verification.csv; tables/p12_U_gjr_constraint_audit.csv; tables/p12_U_forecast_alignment_audit.csv; tables/p12_V_es_size.csv
+Data summary and checksums,Parts 0B and 1,tables/table_data_summary.csv; CHECKSUMS.csv (archive top level; Part 0B writes the same file to data/clean/)
+Consistency checks and exceptions,Part 10,tables/table_checks.csv; tables/table_exceptions.csv; tables/table_paper_vs_run.csv
